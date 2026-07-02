@@ -1,0 +1,28 @@
+.about-container{
+
+    width:70%;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+}
+
+.about-container h2{
+
+    margin-top:20px;
+}
+
+.about-container ul{
+
+    margin-top:20px;
+
+    margin-left:40px;
+
+    line-height:2;
+}
